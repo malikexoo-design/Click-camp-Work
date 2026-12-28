@@ -1,0 +1,6 @@
+{
+  "name": "ClickCamp Onboarding & Documentation Portal",
+  "description": "Automated candidate onboarding, offer letter and appointment letter PDF generation, compensation & PF calculation, and 3-stage employee credential tracking portal for ClickCamp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
